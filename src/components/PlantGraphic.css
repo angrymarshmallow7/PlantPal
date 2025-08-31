@@ -1,0 +1,56 @@
+.plant-card {
+  width: 120px;
+  height: auto;
+  display: flex;
+  flex-direction: column; /* stack name above SVG */
+  align-items: center;
+  padding: 8px;
+  border-radius: 16px;
+  margin: 10px;
+  background: #f5fff5;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plant-card.grow {
+  transform: scale(1.2);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+}
+
+.plant-name-graphic {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 6px;
+  text-align: center;
+  word-break: break-word; /* prevents long names from overflowing */
+}
+
+.watering-pot {
+  position: absolute;
+  top: -30px;
+  left: 35px;
+  font-size: 20px;
+  animation: waterDrop 1.2s ease forwards;
+}
+
+@keyframes waterDrop {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(40px);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+}
+
+/* Optional grow effect */
+.grow {
+  transform: scale(1.1);
+  transition: transform 0.5s ease-in-out;
+}

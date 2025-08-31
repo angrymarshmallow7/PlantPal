@@ -1,0 +1,85 @@
+.plant-buttons-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.plant-buttons-title {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #2e7d32;
+}
+
+.no-plants {
+  color: #666;
+  font-style: italic;
+}
+
+.plant-action-card {
+  background: #f5fff5;
+  border: 2px solid #cce5cc;
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin: 16px auto;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.plant-action-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 14px rgba(0,0,0,0.15);
+}
+
+.plant-name {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #1b5e20;
+  margin-bottom: 12px;
+  text-shadow: 0.5px 0.5px #c8e6c9;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.plant-action-btn {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.plant-action-btn.water {
+  background: #42a5f5;
+  color: white;
+}
+
+.plant-action-btn.water:hover {
+  background: #1e88e5;
+}
+
+.plant-action-btn.sunlight {
+  background: #fdd835;
+  color: #333;
+}
+
+.plant-action-btn.sunlight:hover {
+  background: #fbc02d;
+}
+
+.plant-action-btn.remove {
+  background: #ef5350;
+  color: white;
+}
+
+.plant-action-btn.remove:hover {
+  background: #d32f2f;
+}
